@@ -1,0 +1,23 @@
+# Data (never commit raw or private customer data)
+data/raw/*
+!data/raw/.gitkeep
+data/sample/*.csv
+*.xlsx
+*.xls
+
+# Generated model artifacts (reproduce with `python -m src.train_model`)
+models/*
+!models/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / environment
+.env
+*.key
+.DS_Store
